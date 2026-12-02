@@ -1,0 +1,8 @@
+.git
+target
+node_modules
+.env
+.env.*
+docs
+output
+*.zip
